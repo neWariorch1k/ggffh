@@ -240,7 +240,7 @@ public final class RelayClient {
 
 	private static void actionBar(Minecraft mc, Component text) {
 		if (mc.player != null) {
-			mc.player.displayClientMessage(text, true);
+			mc.player.sendOverlayMessage(text);
 		}
 	}
 
