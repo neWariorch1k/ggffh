@@ -65,7 +65,7 @@ public class PingWheelScreen extends Screen {
 			errorKey = "multiwaypoints.relay_offline";
 		}
 		if (errorKey != null && this.minecraft.player != null) {
-			this.minecraft.player.displayClientMessage(Component.translatable(errorKey), true);
+			this.minecraft.player.sendOverlayMessage(Component.translatable(errorKey));
 		}
 		this.onClose();
 	}
