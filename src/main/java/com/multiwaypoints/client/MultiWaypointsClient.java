@@ -95,7 +95,7 @@ public class MultiWaypointsClient implements ClientModInitializer {
 		}
 		Vec3 target = findTarget(mc);
 		if (target == null) {
-			mc.player.displayClientMessage(Component.translatable("multiwaypoints.no_target"), true);
+			mc.player.sendOverlayMessage(Component.translatable("multiwaypoints.no_target"));
 			return;
 		}
 		RelayClient.reloadIfConfigChanged();
