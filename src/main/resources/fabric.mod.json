@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "multiwaypoints",
+  "version": "${version}",
+  "name": "MultiWaypoints+",
+  "description": "Radial ping wheel and party waypoints shared through a relay server (enemy / help / box / loot ...).",
+  "authors": [
+    "Author"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.multiwaypoints.client.MultiWaypointsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
